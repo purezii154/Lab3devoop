@@ -1,0 +1,15 @@
+
+services:
+  nginx:
+    ports:
+      - "8080:80" # Use different port for staging
+    environment:
+      - NODE_ENV=staging
+
+  frontend:
+    environment:
+      - NODE_ENV=staging
+
+  backend:
+    environment:
+      - NODE_ENV=staging

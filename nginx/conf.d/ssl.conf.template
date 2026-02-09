@@ -1,0 +1,16 @@
+# Template for SSL configuration
+# Rename this file to ssl.conf when you have certificates
+
+# server {
+#     listen 443 ssl http2;
+#     server_name localhost;
+#     server_tokens off;
+#
+#     ssl_certificate /etc/nginx/ssl/live/localhost/fullchain.pem;
+#     ssl_certificate_key /etc/nginx/ssl/live/localhost/privkey.pem;
+#     
+#     location / {
+#         proxy_pass http://frontend:80;
+#         # ... other proxy settings
+#     }
+# }
